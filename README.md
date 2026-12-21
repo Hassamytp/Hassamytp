@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Hassam 👋
 
-<!--
-**Hassamytp/Hassamytp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Software Developer based in Florence, Italy. Computer Science graduate (UCI) and former Data Structures lecturer.
 
-Here are some ideas to get you started:
+## Tech I work with
+- Java · C# · JavaScript · HTML/CSS · SQL · Git · PHP (basic)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Studying AI programming: deep learning (fast.ai), LLMs (Hugging Face), AI agents
+- Looking for a junior software developer role in Florence / remote in Italy
+
+## Languages
+Spanish (native) · English (advanced) · Italian (advanced)
+
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/hassam-torres-pérez-14549a280)
